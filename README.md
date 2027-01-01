@@ -1,6 +1,6 @@
 ### Hi, I'm Akanksha.
 
-I like problems where nobody knows the answer yet. I'm finishing an MS in Information Systems and an MBA at Iowa State, and I'm open to new-grad roles in AI, ML and data from May 2027.
+I like problems where nobody knows the answer yet. I'm finishing an MS in Information Systems and an MBA at Iowa State, where I also do NLP research. In 2025, I added vision models to R's torchvision through Google Summer of Code. I'm open to new-grad roles in AI, ML and data from May 2027.
 
 Every shop is something I worked on. Pick a door.
 
@@ -11,13 +11,11 @@ Every shop is something I worked on. Pick a door.
 **What I work with**
 
 Languages and frameworks<br>
-<img src="skills/python.svg" height="32" alt="Python"> <img src="skills/typescript.svg" height="32" alt="TypeScript"> <img src="skills/javascript.svg" height="32" alt="JavaScript"> <img src="skills/sql.svg" height="32" alt="SQL"> <img src="skills/r.svg" height="32" alt="R"> <img src="skills/fastapi.svg" height="32" alt="FastAPI"> <img src="skills/react.svg" height="32" alt="React"> <img src="skills/next-js.svg" height="32" alt="Next.js"> <img src="skills/swift.svg" height="32" alt="Swift"><br>
-<sub>Also: REST APIs</sub>
+<img src="skills/python.svg" height="32" alt="Python"> <img src="skills/typescript.svg" height="32" alt="TypeScript"> <img src="skills/javascript.svg" height="32" alt="JavaScript"> <img src="skills/sql.svg" height="32" alt="SQL"> <img src="skills/r.svg" height="32" alt="R"> <img src="skills/fastapi.svg" height="32" alt="FastAPI"> <img src="skills/react.svg" height="32" alt="React"> <img src="skills/next-js.svg" height="32" alt="Next.js"> <img src="skills/swift.svg" height="32" alt="Swift">
 
 AI and ML<br>
 <img src="skills/claude-api.svg" height="32" alt="Claude API"> <img src="skills/pytorch.svg" height="32" alt="PyTorch"> <img src="skills/hugging-face.svg" height="32" alt="Hugging Face"> <img src="skills/scikit-learn.svg" height="32" alt="scikit-learn"> <img src="skills/pandas.svg" height="32" alt="pandas"><br>
 <sub>LLMs, RAG, multi-agent systems, LLM evaluation, prompt engineering, fine-tuning, NLP, computer vision, time series forecasting, anomaly detection, statistical modeling</sub>
 
 Data and infrastructure<br>
-<img src="skills/aws.svg" height="32" alt="AWS"> <img src="skills/azure.svg" height="32" alt="Azure"> <img src="skills/docker.svg" height="32" alt="Docker"> <img src="skills/postgresql.svg" height="32" alt="PostgreSQL"> <img src="skills/timescaledb.svg" height="32" alt="TimescaleDB"> <img src="skills/redis.svg" height="32" alt="Redis"> <img src="skills/celery.svg" height="32" alt="Celery"> <img src="skills/github-actions.svg" height="32" alt="GitHub Actions"> <img src="skills/git.svg" height="32" alt="Git"><br>
-<sub>Also: CI/CD</sub>
+<img src="skills/aws.svg" height="32" alt="AWS"> <img src="skills/azure.svg" height="32" alt="Azure"> <img src="skills/docker.svg" height="32" alt="Docker"> <img src="skills/postgresql.svg" height="32" alt="PostgreSQL"> <img src="skills/timescaledb.svg" height="32" alt="TimescaleDB"> <img src="skills/redis.svg" height="32" alt="Redis"> <img src="skills/celery.svg" height="32" alt="Celery"> <img src="skills/github-actions.svg" height="32" alt="GitHub Actions">
