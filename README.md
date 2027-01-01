@@ -15,7 +15,7 @@ Languages and frameworks<br>
 
 AI and ML<br>
 <img src="skills/claude-api.svg" height="32" alt="Claude API"> <img src="skills/pytorch.svg" height="32" alt="PyTorch"> <img src="skills/hugging-face.svg" height="32" alt="Hugging Face"> <img src="skills/scikit-learn.svg" height="32" alt="scikit-learn"> <img src="skills/pandas.svg" height="32" alt="pandas"><br>
-<sub>LLMs, RAG, multi-agent systems, LLM evaluation, prompt engineering, fine-tuning, NLP, computer vision, time series forecasting, anomaly detection, statistical modeling</sub>
+<sub>LLMs, RAG, LLM evaluation, NLP, computer vision, forecasting</sub>
 
 Data and infrastructure<br>
 <img src="skills/aws.svg" height="32" alt="AWS"> <img src="skills/azure.svg" height="32" alt="Azure"> <img src="skills/docker.svg" height="32" alt="Docker"> <img src="skills/postgresql.svg" height="32" alt="PostgreSQL"> <img src="skills/timescaledb.svg" height="32" alt="TimescaleDB"> <img src="skills/redis.svg" height="32" alt="Redis"> <img src="skills/celery.svg" height="32" alt="Celery"> <img src="skills/github-actions.svg" height="32" alt="GitHub Actions">
